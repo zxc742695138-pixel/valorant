@@ -1,7 +1,7 @@
 {
   "team_id": "11328",
-  "crawled_at": "2026-11-28T09:09:15.681Z",
-  "since": "2025-12-29T09:07:44.980Z",
+  "crawled_at": "2026-11-29T09:10:31.079Z",
+  "since": "2025-12-29T09:08:27.554Z",
   "matches": [
     {
       "url": "https://www.vlr.gg/793780/victory-no-limits-gaming-vs-funplus-phoenix-china-national-tournament-season-7-pro-qualifier-lr2",
@@ -76,6 +76,30 @@
         {
           "map": "Sunset",
           "score": "13-2",
+          "rounds": []
+        }
+      ]
+    },
+    {
+      "url": "https://www.vlr.gg/788049/funplus-phoenix-vs-unsettled-resentment-china-national-tournament-season-7-pro-qualifier-d10",
+      "date": "2026-11-22 03:30:00",
+      "event": "China National Tournament Season 7: Pro Qualifier",
+      "stage": "Group Stage: Day 10",
+      "team1": "FunPlus Phoenix",
+      "team2": "Unsettled Resentment",
+      "team1_id": "11328",
+      "team2_id": "21919",
+      "match_result": "0-2",
+      "winner": "Unsettled Resentment",
+      "map_result": [
+        {
+          "map": "Abyss",
+          "score": "4-13",
+          "rounds": []
+        },
+        {
+          "map": "Lotus",
+          "score": "16-18",
           "rounds": []
         }
       ]
