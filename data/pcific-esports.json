@@ -1,8 +1,81 @@
 {
   "team_id": "3478",
-  "crawled_at": "2026-11-29T09:06:05.373Z",
-  "since": "2025-12-29T09:04:36.042Z",
+  "crawled_at": "2026-11-30T10:05:12.748Z",
+  "since": "2025-12-29T10:04:22.591Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/777035/zyne-esports-vs-pcific-esports-spike-series-2026-convergence-emea-t-rkiye-r7",
+      "date": "2026-11-29 10:00:00",
+      "event": "Spike Series 2026: Convergence EMEA - Türkiye",
+      "stage": "Group Stage: Round 7",
+      "team1": "Zyne Esports",
+      "team2": "PCIFIC Esports",
+      "team1_id": "23484",
+      "team2_id": "3478",
+      "match_result": "0-2",
+      "winner": "PCIFIC Esports",
+      "map_result": [
+        {
+          "map": "Lotus",
+          "score": "9-13",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "3-0",
+            "4-0",
+            "5-0",
+            "5-1",
+            "6-1",
+            "6-2",
+            "6-3",
+            "7-3",
+            "7-4",
+            "7-5",
+            "8-5",
+            "8-6",
+            "8-7",
+            "8-8",
+            "8-9",
+            "8-10",
+            "8-11",
+            "8-12",
+            "9-12",
+            "9-13"
+          ]
+        },
+        {
+          "map": "Summit",
+          "score": "10-13",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "1-2",
+            "2-2",
+            "3-2",
+            "3-3",
+            "4-3",
+            "4-4",
+            "5-4",
+            "6-4",
+            "7-4",
+            "8-4",
+            "8-5",
+            "8-6",
+            "8-7",
+            "8-8",
+            "8-9",
+            "9-9",
+            "9-10",
+            "9-11",
+            "9-12",
+            "10-12",
+            "10-13"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/793640/pcific-esports-vs-galatasaray-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-winners-b",
       "date": "2026-11-26 12:30:00",
