@@ -1,8 +1,69 @@
 {
   "team_id": "427",
-  "crawled_at": "2026-12-02T22:54:33.932Z",
-  "since": "2025-12-29T22:53:22.936Z",
+  "crawled_at": "2026-12-04T02:08:01.008Z",
+  "since": "2025-12-29T02:07:12.534Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/793740/envy-vs-counterfeit-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubsf",
+      "date": "2026-12-02 20:25:00",
+      "event": "VCT 2027: America Kickoff - North America Qualifier Playoffs",
+      "stage": "Playoffs : Upper Semifinals",
+      "team1": "ENVY",
+      "team2": "counterfeit",
+      "team1_id": "427",
+      "team2_id": "23815",
+      "match_result": "2-0",
+      "winner": "ENVY",
+      "map_result": [
+        {
+          "map": "Sunset",
+          "score": "13-4",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "3-0",
+            "4-0",
+            "5-0",
+            "6-0",
+            "7-0",
+            "8-0",
+            "8-1",
+            "8-2",
+            "8-3",
+            "9-3",
+            "9-4",
+            "10-4",
+            "11-4",
+            "12-4",
+            "13-4"
+          ]
+        },
+        {
+          "map": "Bind",
+          "score": "13-3",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "3-0",
+            "4-0",
+            "5-0",
+            "6-0",
+            "7-0",
+            "8-0",
+            "8-1",
+            "8-2",
+            "9-2",
+            "9-3",
+            "10-3",
+            "11-3",
+            "12-3",
+            "13-3"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/793737/envy-vs-wildcard-vct-2027-america-kickoff-north-america-qualifier-playoffs-ubqf",
       "date": "2026-12-01 19:30:00",

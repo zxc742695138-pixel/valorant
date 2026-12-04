@@ -1,8 +1,76 @@
 {
   "team_id": "3478",
-  "crawled_at": "2026-12-02T22:58:54.324Z",
-  "since": "2025-12-29T22:57:48.429Z",
+  "crawled_at": "2026-12-04T02:11:17.132Z",
+  "since": "2025-12-29T02:10:24.653Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/794136/pcific-esports-vs-fire-flux-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-lr1",
+      "date": "2026-12-03 12:30:00",
+      "event": "VCT 2027: EMEA Kickoff - Türkiye Qualifier",
+      "stage": "Playoffs: Lower Round 1",
+      "team1": "PCIFIC Esports",
+      "team2": "Fire Flux Esports",
+      "team1_id": "3478",
+      "team2_id": "20085",
+      "match_result": "2-0",
+      "winner": "PCIFIC Esports",
+      "map_result": [
+        {
+          "map": "Abyss",
+          "score": "13-4",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "2-1",
+            "2-2",
+            "3-2",
+            "4-2",
+            "5-2",
+            "5-3",
+            "6-3",
+            "7-3",
+            "8-3",
+            "9-3",
+            "9-4",
+            "10-4",
+            "11-4",
+            "12-4",
+            "13-4"
+          ]
+        },
+        {
+          "map": "Corrode",
+          "score": "13-10",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "3-0",
+            "4-0",
+            "4-1",
+            "5-1",
+            "6-1",
+            "7-1",
+            "8-1",
+            "9-1",
+            "10-1",
+            "10-2",
+            "10-3",
+            "10-4",
+            "11-4",
+            "12-4",
+            "12-5",
+            "12-6",
+            "12-7",
+            "12-8",
+            "12-9",
+            "12-10",
+            "13-10"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/794132/eternal-fire-vs-pcific-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-ubsf",
       "date": "2026-12-02 09:30:00",
