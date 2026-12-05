@@ -1,8 +1,94 @@
 {
   "team_id": "278",
-  "crawled_at": "2026-12-04T02:16:51.015Z",
-  "since": "2025-12-29T02:16:05.718Z",
+  "crawled_at": "2026-12-05T09:39:02.003Z",
+  "since": "2025-12-29T09:37:27.935Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/795967/amenochihare-vs-detonation-focusme-vct-2027-pacific-kickoff-japan-qualifier-lr1",
+      "date": "2026-12-04 02:00:00",
+      "event": "VCT 2027: Pacific Kickoff - Japan Qualifier",
+      "stage": "Playoffs: Lower Round 1",
+      "team1": "amenochihare",
+      "team2": "DetonatioN FocusMe",
+      "team1_id": "23648",
+      "team2_id": "278",
+      "match_result": "1-2",
+      "winner": "DetonatioN FocusMe",
+      "map_result": [
+        {
+          "map": "Sunset",
+          "score": "3-13",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "0-3",
+            "0-4",
+            "0-5",
+            "0-6",
+            "0-7",
+            "0-8",
+            "0-9",
+            "1-9",
+            "2-9",
+            "2-10",
+            "2-11",
+            "2-12",
+            "3-12",
+            "3-13"
+          ]
+        },
+        {
+          "map": "Lotus",
+          "score": "13-5",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "2-1",
+            "3-1",
+            "4-1",
+            "4-2",
+            "5-2",
+            "6-2",
+            "6-3",
+            "7-3",
+            "8-3",
+            "8-4",
+            "8-5",
+            "9-5",
+            "10-5",
+            "11-5",
+            "12-5",
+            "13-5"
+          ]
+        },
+        {
+          "map": "Haven",
+          "score": "4-13",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "0-3",
+            "1-3",
+            "1-4",
+            "1-5",
+            "1-6",
+            "1-7",
+            "1-8",
+            "2-8",
+            "2-9",
+            "2-10",
+            "3-10",
+            "4-10",
+            "4-11",
+            "4-12",
+            "4-13"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/795960/detonation-focusme-vs-murash-gaming-vct-2027-pacific-kickoff-japan-qualifier-ubqf",
       "date": "2026-12-02 04:35:00",

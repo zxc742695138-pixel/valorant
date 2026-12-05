@@ -1,15 +1,15 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-04T02:17:33.675Z",
+  "crawled_at": "2026-12-05T09:40:26.072Z",
   "from": "2026-01-01",
-  "to": "2026-12-04",
-  "last_match": "2026-12-02",
+  "to": "2026-12-05",
+  "last_match": "2026-12-04",
   "gap": 4,
   "top": 8,
   "min_maps": 10,
   "notes": [
     "43 map của Esports World Cup 2026: China Qualifier (12/05–18/05) không có dữ liệu từng round trên vlr.gg nên không được tính.",
-    "2 map của China National Tournament Season 7: Finals (30/11–01/12) không có dữ liệu từng round trên vlr.gg nên không được tính.",
+    "6 map của China National Tournament Season 7: Finals (30/11–04/12) không có dữ liệu từng round trên vlr.gg nên không được tính.",
     "38 map của China National Tournament Season 7: Pro Qualifier (13/11–25/11) không có dữ liệu từng round trên vlr.gg nên không được tính."
   ],
   "regions": [
@@ -89,20 +89,20 @@
           "group": "Một chiều"
         },
         {
-          "team": "Nongshim RedForce",
-          "maps": 114,
-          "bigW": 43,
-          "bigL": 23,
-          "share": 0.5789473684210527,
-          "enough": true,
-          "group": "Giằng co"
-        },
-        {
           "team": "Rex Regum Qeon",
           "maps": 64,
           "bigW": 15,
           "bigL": 22,
           "share": 0.578125,
+          "enough": true,
+          "group": "Giằng co"
+        },
+        {
+          "team": "Nongshim RedForce",
+          "maps": 117,
+          "bigW": 44,
+          "bigL": 23,
+          "share": 0.5726495726495726,
           "enough": true,
           "group": "Giằng co"
         },
@@ -117,10 +117,10 @@
         },
         {
           "team": "VARREL",
-          "maps": 49,
+          "maps": 52,
           "bigW": 6,
-          "bigL": 15,
-          "share": 0.42857142857142855,
+          "bigL": 16,
+          "share": 0.4230769230769231,
           "enough": true,
           "group": "Giằng co"
         }
@@ -136,7 +136,7 @@
         "Paper Rex"
       ],
       "previous": {
-        "crawled_at": "2026-12-02T23:06:58.205Z",
+        "crawled_at": "2026-12-04T02:17:33.675Z",
         "added": [],
         "removed": []
       }
@@ -264,7 +264,7 @@
         "Evil Geniuses"
       ],
       "previous": {
-        "crawled_at": "2026-12-02T23:06:58.205Z",
+        "crawled_at": "2026-12-04T02:17:33.675Z",
         "added": [],
         "removed": []
       }
@@ -392,7 +392,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-02T23:06:58.205Z",
+        "crawled_at": "2026-12-04T02:17:33.675Z",
         "added": [],
         "removed": []
       }

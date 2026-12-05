@@ -1,8 +1,56 @@
 {
   "team_id": "11328",
-  "crawled_at": "2026-12-04T02:13:48.460Z",
-  "since": "2025-12-29T02:12:30.856Z",
+  "crawled_at": "2026-12-05T09:32:34.763Z",
+  "since": "2025-12-29T09:30:13.112Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/797687/victory-no-limits-gaming-vs-funplus-phoenix-china-national-tournament-season-7-finals-qf",
+      "date": "2026-12-04 23:00:00",
+      "event": "China National Tournament Season 7: Finals",
+      "stage": "Playoffs: Quarterfinals",
+      "team1": "Victory No Limits Gaming",
+      "team2": "FunPlus Phoenix",
+      "team1_id": "23699",
+      "team2_id": "11328",
+      "match_result": "2-0",
+      "winner": "Victory No Limits Gaming",
+      "map_result": [
+        {
+          "map": "Sunset",
+          "score": "13-9",
+          "rounds": []
+        },
+        {
+          "map": "Abyss",
+          "score": "13-8",
+          "rounds": []
+        }
+      ]
+    },
+    {
+      "url": "https://www.vlr.gg/797335/wlh-vs-funplus-phoenix-china-national-tournament-season-7-finals-r4-2-1",
+      "date": "2026-12-02 23:00:00",
+      "event": "China National Tournament Season 7: Finals",
+      "stage": "Closed Qualifier: Round 4 (2-1)",
+      "team1": "WLH",
+      "team2": "FunPlus Phoenix",
+      "team1_id": "25971",
+      "team2_id": "11328",
+      "match_result": "0-2",
+      "winner": "FunPlus Phoenix",
+      "map_result": [
+        {
+          "map": "Abyss",
+          "score": "4-13",
+          "rounds": []
+        },
+        {
+          "map": "Haven",
+          "score": "1-13",
+          "rounds": []
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/796770/xxx-vs-funplus-phoenix-china-national-tournament-season-7-finals-r3-1-1",
       "date": "2026-12-02 02:00:00",
