@@ -1,9 +1,9 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-05T09:40:26.072Z",
+  "crawled_at": "2026-12-06T09:24:10.911Z",
   "from": "2026-01-01",
-  "to": "2026-12-05",
-  "last_match": "2026-12-04",
+  "to": "2026-12-06",
+  "last_match": "2026-12-05",
   "gap": 4,
   "top": 8,
   "min_maps": 10,
@@ -136,7 +136,7 @@
         "Paper Rex"
       ],
       "previous": {
-        "crawled_at": "2026-12-04T02:17:33.675Z",
+        "crawled_at": "2026-12-05T09:40:26.072Z",
         "added": [],
         "removed": []
       }
@@ -264,7 +264,7 @@
         "Evil Geniuses"
       ],
       "previous": {
-        "crawled_at": "2026-12-04T02:17:33.675Z",
+        "crawled_at": "2026-12-05T09:40:26.072Z",
         "added": [],
         "removed": []
       }
@@ -274,28 +274,28 @@
       "teams": [
         {
           "team": "EDward Gaming",
-          "maps": 101,
+          "maps": 103,
           "bigW": 37,
-          "bigL": 38,
-          "share": 0.7425742574257426,
+          "bigL": 39,
+          "share": 0.7378640776699029,
           "enough": true,
           "group": "Một chiều"
         },
         {
           "team": "Bilibili Gaming",
-          "maps": 80,
-          "bigW": 30,
+          "maps": 82,
+          "bigW": 31,
           "bigL": 28,
-          "share": 0.725,
+          "share": 0.7195121951219512,
           "enough": true,
           "group": "Một chiều"
         },
         {
           "team": "Dragon Ranger Gaming",
-          "maps": 87,
+          "maps": 89,
           "bigW": 30,
-          "bigL": 32,
-          "share": 0.7126436781609196,
+          "bigL": 33,
+          "share": 0.7078651685393258,
           "enough": true,
           "group": "Một chiều"
         },
@@ -392,7 +392,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-04T02:17:33.675Z",
+        "crawled_at": "2026-12-05T09:40:26.072Z",
         "added": [],
         "removed": []
       }
