@@ -1,8 +1,131 @@
 {
   "team_id": "2359",
-  "crawled_at": "2026-12-06T09:01:11.357Z",
-  "since": "2025-12-29T08:58:38.728Z",
+  "crawled_at": "2026-12-07T09:59:51.445Z",
+  "since": "2025-12-29T09:57:20.890Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/797961/leviat-n-vs-trace-esports-radiant-international-invitational-2026-main-event-r1",
+      "date": "2026-12-06 07:00:00",
+      "event": "Radiant International Invitational 2026",
+      "stage": "Main Event: Round 1",
+      "team1": "LEVIATÁN",
+      "team2": "Trace Esports",
+      "team1_id": "2359",
+      "team2_id": "12685",
+      "match_result": "1-0",
+      "winner": "LEVIATÁN",
+      "map_result": [
+        {
+          "map": "Haven",
+          "score": "13-3",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "3-0",
+            "4-0",
+            "5-0",
+            "6-0",
+            "6-1",
+            "7-1",
+            "8-1",
+            "9-1",
+            "9-2",
+            "9-3",
+            "10-3",
+            "11-3",
+            "12-3",
+            "13-3"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.vlr.gg/797958/leviat-n-vs-team-vitality-valorant-radiant-international-invitational-2026-main-event-r1",
+      "date": "2026-12-06 04:00:00",
+      "event": "Radiant International Invitational 2026",
+      "stage": "Main Event: Round 1",
+      "team1": "LEVIATÁN",
+      "team2": "Team Vitality",
+      "team1_id": "2359",
+      "team2_id": "2059",
+      "match_result": "1-0",
+      "winner": "LEVIATÁN",
+      "map_result": [
+        {
+          "map": "Summit",
+          "score": "13-10",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "1-1",
+            "2-1",
+            "3-1",
+            "4-1",
+            "5-1",
+            "5-2",
+            "5-3",
+            "5-4",
+            "6-4",
+            "6-5",
+            "6-6",
+            "7-6",
+            "8-6",
+            "9-6",
+            "9-7",
+            "9-8",
+            "9-9",
+            "9-10",
+            "10-10",
+            "11-10",
+            "12-10",
+            "13-10"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.vlr.gg/797957/leviat-n-vs-team-vitality-valorant-radiant-international-invitational-2026-main-event-r1",
+      "date": "2026-12-06 03:00:00",
+      "event": "Radiant International Invitational 2026",
+      "stage": "Main Event: Round 1",
+      "team1": "LEVIATÁN",
+      "team2": "Team Vitality",
+      "team1_id": "2359",
+      "team2_id": "2059",
+      "match_result": "1-0",
+      "winner": "LEVIATÁN",
+      "map_result": [
+        {
+          "map": "Corrode",
+          "score": "13-8",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "0-3",
+            "0-4",
+            "1-4",
+            "1-5",
+            "2-5",
+            "3-5",
+            "3-6",
+            "4-6",
+            "5-6",
+            "6-6",
+            "7-6",
+            "8-6",
+            "9-6",
+            "10-6",
+            "10-7",
+            "11-7",
+            "11-8",
+            "12-8",
+            "13-8"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/734311/leviat-n-vs-g2-esports-vct-2026-americas-stage-2-lr2",
       "date": "2026-08-30 17:00:00",
