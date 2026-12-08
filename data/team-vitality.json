@@ -1,8 +1,49 @@
 {
   "team_id": "2059",
-  "crawled_at": "2026-12-07T10:07:17.137Z",
-  "since": "2025-12-29T10:04:16.558Z",
+  "crawled_at": "2026-12-08T12:06:19.579Z",
+  "since": "2025-12-29T12:03:05.579Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/797967/team-vitality-vs-gen-g-radiant-international-invitational-2026-main-event-r3",
+      "date": "2026-12-08 03:00:00",
+      "event": "Radiant International Invitational 2026",
+      "stage": "Main Event: Round 3",
+      "team1": "Team Vitality",
+      "team2": "Gen.G",
+      "team1_id": "2059",
+      "team2_id": "17",
+      "match_result": "1-0",
+      "winner": "Team Vitality",
+      "map_result": [
+        {
+          "map": "Lotus",
+          "score": "13-7",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "1-1",
+            "1-2",
+            "2-2",
+            "2-3",
+            "2-4",
+            "3-4",
+            "4-4",
+            "5-4",
+            "6-4",
+            "6-5",
+            "7-5",
+            "8-5",
+            "9-5",
+            "10-5",
+            "11-5",
+            "11-6",
+            "11-7",
+            "12-7",
+            "13-7"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/797958/leviat-n-vs-team-vitality-valorant-radiant-international-invitational-2026-main-event-r1",
       "date": "2026-12-06 04:00:00",

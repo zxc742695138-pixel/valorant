@@ -1,8 +1,94 @@
 {
   "team_id": "12685",
-  "crawled_at": "2026-12-07T10:15:49.337Z",
-  "since": "2025-12-29T10:14:07.582Z",
+  "crawled_at": "2026-12-08T12:15:26.204Z",
+  "since": "2025-12-29T12:13:37.567Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/797969/trace-esports-vs-jd-gaming-radiant-international-invitational-2026-main-event-r3",
+      "date": "2026-12-08 05:45:00",
+      "event": "Radiant International Invitational 2026",
+      "stage": "Main Event: Round 3",
+      "team1": "Trace Esports",
+      "team2": "JD Gaming",
+      "team1_id": "12685",
+      "team2_id": "13576",
+      "match_result": "0-1",
+      "winner": "JD Gaming",
+      "map_result": [
+        {
+          "map": "Sunset",
+          "score": "9-13",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "2-1",
+            "2-2",
+            "2-3",
+            "2-4",
+            "3-4",
+            "3-5",
+            "3-6",
+            "3-7",
+            "4-7",
+            "4-8",
+            "5-8",
+            "6-8",
+            "6-9",
+            "6-10",
+            "7-10",
+            "8-10",
+            "9-10",
+            "9-11",
+            "9-12",
+            "9-13"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.vlr.gg/797968/trace-esports-vs-gen-g-radiant-international-invitational-2026-main-event-r3",
+      "date": "2026-12-08 04:20:00",
+      "event": "Radiant International Invitational 2026",
+      "stage": "Main Event: Round 3",
+      "team1": "Trace Esports",
+      "team2": "Gen.G",
+      "team1_id": "12685",
+      "team2_id": "17",
+      "match_result": "0-1",
+      "winner": "Gen.G",
+      "map_result": [
+        {
+          "map": "Haven",
+          "score": "9-13",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "0-3",
+            "0-4",
+            "0-5",
+            "1-5",
+            "2-5",
+            "2-6",
+            "3-6",
+            "3-7",
+            "4-7",
+            "4-8",
+            "4-9",
+            "4-10",
+            "4-11",
+            "4-12",
+            "5-12",
+            "6-12",
+            "7-12",
+            "8-12",
+            "9-12",
+            "9-13"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/797961/leviat-n-vs-trace-esports-radiant-international-invitational-2026-main-event-r1",
       "date": "2026-12-06 07:00:00",
