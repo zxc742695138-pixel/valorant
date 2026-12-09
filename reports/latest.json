@@ -1,8 +1,8 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-08T12:22:17.657Z",
+  "crawled_at": "2026-12-09T13:12:59.934Z",
   "from": "2026-01-01",
-  "to": "2026-12-08",
+  "to": "2026-12-09",
   "last_match": "2026-12-08",
   "gap": 4,
   "top": 8,
@@ -136,7 +136,7 @@
         "Nongshim RedForce"
       ],
       "previous": {
-        "crawled_at": "2026-12-07T10:21:53.135Z",
+        "crawled_at": "2026-12-08T12:22:17.657Z",
         "added": [],
         "removed": []
       }
@@ -264,7 +264,7 @@
         "Evil Geniuses"
       ],
       "previous": {
-        "crawled_at": "2026-12-07T10:21:53.135Z",
+        "crawled_at": "2026-12-08T12:22:17.657Z",
         "added": [],
         "removed": []
       }
@@ -291,20 +291,20 @@
           "group": "Một chiều"
         },
         {
+          "team": "JD Gaming",
+          "maps": 100,
+          "bigW": 33,
+          "bigL": 38,
+          "share": 0.71,
+          "enough": true,
+          "group": "Một chiều"
+        },
+        {
           "team": "Dragon Ranger Gaming",
           "maps": 89,
           "bigW": 30,
           "bigL": 33,
           "share": 0.7078651685393258,
-          "enough": true,
-          "group": "Một chiều"
-        },
-        {
-          "team": "JD Gaming",
-          "maps": 98,
-          "bigW": 33,
-          "bigL": 36,
-          "share": 0.7040816326530612,
           "enough": true,
           "group": "Một chiều"
         },
@@ -384,15 +384,15 @@
       "whitelist": [
         "EDward Gaming",
         "Bilibili Gaming",
-        "Dragon Ranger Gaming",
         "JD Gaming",
+        "Dragon Ranger Gaming",
         "FunPlus Phoenix",
         "Xi Lai Gaming",
         "Nova Esports",
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-07T10:21:53.135Z",
+        "crawled_at": "2026-12-08T12:22:17.657Z",
         "added": [],
         "removed": []
       }

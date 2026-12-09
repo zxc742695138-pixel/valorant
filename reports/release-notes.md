@@ -10,7 +10,7 @@ Ví dụ (Americas): ENVY vs KRÜ Esports → được cược đội dẫn trư
 
 ## Danh sách
 
-- Dữ liệu: vlr.gg, mùa 2026 (2026-01-01 → 2026-12-08), mọi giải, chỉ trận giữa hai đội nhượng quyền
+- Dữ liệu: vlr.gg, mùa 2026 (2026-01-01 → 2026-12-09), mọi giải, chỉ trận giữa hai đội nhượng quyền
 - Chỉ số: % map của đội kết thúc **cách ≥ 4 round** (thắng đậm hoặc thua đậm)
 - **Whitelist (Một chiều)** = 8/12 đội có tỉ lệ cao nhất mỗi khu vực; đội có dưới 10 map trong mùa chưa được xếp nhóm (không cược)
 
@@ -18,7 +18,7 @@ Ví dụ (Americas): ENVY vs KRÜ Esports → được cược đội dẫn trư
 |---|---|---|---|
 | Pacific | FULL SENSE 71%, Team Secret 70%, KIWOOM DRX 68%, T1 65%, DetonatioN FocusMe 63%, ZETA DIVISION 61%, Global Esports 61%, Nongshim RedForce 59% | Paper Rex 59%, Rex Regum Qeon 58%, Gen.G 56%, VARREL 46% | không đổi |
 | Americas | ENVY 75%, KRÜ Esports 75%, FURIA 73%, Cloud9 67%, LEVIATÁN 66%, MIBR 66%, G2 Esports 65%, Evil Geniuses 65% | LOUD 65%, NRG 62%, Sentinels 61%, 100 Thieves 61% | không đổi |
-| China | EDward Gaming 74%, Bilibili Gaming 71%, Dragon Ranger Gaming 71%, JD Gaming 70%, FunPlus Phoenix 70%, Xi Lai Gaming 70%, Nova Esports 69%, TYLOO 69% | All Gamers 67%, Trace Esports 64%, Wolves Esports 63%, Titan Esports Club 61% | không đổi |
+| China | EDward Gaming 74%, Bilibili Gaming 71%, JD Gaming 71%, Dragon Ranger Gaming 71%, FunPlus Phoenix 70%, Xi Lai Gaming 70%, Nova Esports 69%, TYLOO 69% | All Gamers 67%, Trace Esports 64%, Wolves Esports 63%, Titan Esports Club 61% | không đổi |
 
 - 43 map của Esports World Cup 2026: China Qualifier (12/05–18/05) không có dữ liệu từng round trên vlr.gg nên không được tính.
 - 6 map của China National Tournament Season 7: Finals (30/11–04/12) không có dữ liệu từng round trên vlr.gg nên không được tính.

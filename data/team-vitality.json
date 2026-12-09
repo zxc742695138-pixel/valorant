@@ -1,8 +1,90 @@
 {
   "team_id": "2059",
-  "crawled_at": "2026-12-08T12:06:19.579Z",
-  "since": "2025-12-29T12:03:05.579Z",
+  "crawled_at": "2026-12-09T13:02:58.419Z",
+  "since": "2025-12-29T13:01:00.418Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/797971/team-vitality-vs-jd-gaming-radiant-international-invitational-2026-main-event-r3",
+      "date": "2026-12-08 08:00:00",
+      "event": "Radiant International Invitational 2026",
+      "stage": "Main Event: Round 3",
+      "team1": "Team Vitality",
+      "team2": "JD Gaming",
+      "team1_id": "2059",
+      "team2_id": "13576",
+      "match_result": "1-0",
+      "winner": "Team Vitality",
+      "map_result": [
+        {
+          "map": "Bind",
+          "score": "13-5",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "3-0",
+            "4-0",
+            "4-1",
+            "5-1",
+            "5-2",
+            "6-2",
+            "7-2",
+            "7-3",
+            "8-3",
+            "8-4",
+            "9-4",
+            "9-5",
+            "10-5",
+            "11-5",
+            "12-5",
+            "13-5"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.vlr.gg/797970/team-vitality-vs-jd-gaming-radiant-international-invitational-2026-main-event-r3",
+      "date": "2026-12-08 07:00:00",
+      "event": "Radiant International Invitational 2026",
+      "stage": "Main Event: Round 3",
+      "team1": "Team Vitality",
+      "team2": "JD Gaming",
+      "team1_id": "2059",
+      "team2_id": "13576",
+      "match_result": "1-0",
+      "winner": "Team Vitality",
+      "map_result": [
+        {
+          "map": "Summit",
+          "score": "13-9",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "1-2",
+            "1-3",
+            "1-4",
+            "2-4",
+            "3-4",
+            "4-4",
+            "4-5",
+            "5-5",
+            "6-5",
+            "7-5",
+            "7-6",
+            "7-7",
+            "8-7",
+            "8-8",
+            "8-9",
+            "9-9",
+            "10-9",
+            "11-9",
+            "12-9",
+            "13-9"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/797967/team-vitality-vs-gen-g-radiant-international-invitational-2026-main-event-r3",
       "date": "2026-12-08 03:00:00",
