@@ -1,8 +1,72 @@
 {
   "team_id": "3478",
-  "crawled_at": "2026-12-09T13:04:52.200Z",
-  "since": "2025-12-29T13:03:43.664Z",
+  "crawled_at": "2026-12-10T15:40:56.073Z",
+  "since": "2025-12-29T15:39:13.096Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/757652/pcific-esports-vs-snake-team-spike-series-2026-convergence-emea-t-rkiye-ubqf",
+      "date": "2026-12-04 10:00:00",
+      "event": "Spike Series 2026: Convergence EMEA - Türkiye",
+      "stage": "Playoffs: Upper Quarterfinals",
+      "team1": "PCIFIC Esports",
+      "team2": "Snake Team",
+      "team1_id": "3478",
+      "team2_id": "26070",
+      "match_result": "2-0",
+      "winner": "PCIFIC Esports",
+      "map_result": [
+        {
+          "map": "Lotus",
+          "score": "13-2",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "2-1",
+            "3-1",
+            "4-1",
+            "5-1",
+            "6-1",
+            "7-1",
+            "8-1",
+            "9-1",
+            "10-1",
+            "10-2",
+            "11-2",
+            "12-2",
+            "13-2"
+          ]
+        },
+        {
+          "map": "Haven",
+          "score": "13-8",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "1-2",
+            "1-3",
+            "2-3",
+            "3-3",
+            "4-3",
+            "5-3",
+            "5-4",
+            "6-4",
+            "7-4",
+            "8-4",
+            "8-5",
+            "8-6",
+            "9-6",
+            "10-6",
+            "11-6",
+            "11-7",
+            "11-8",
+            "12-8",
+            "13-8"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/794137/eternal-fire-vs-pcific-esports-vct-2027-emea-kickoff-t-rkiye-qualifier-playoffs-lbf",
       "date": "2026-12-04 10:00:00",
@@ -119,70 +183,6 @@
             "9-6",
             "9-7",
             "10-7",
-            "11-7",
-            "11-8",
-            "12-8",
-            "13-8"
-          ]
-        }
-      ]
-    },
-    {
-      "url": "https://www.vlr.gg/757652/pcific-esports-vs-snake-team-spike-series-2026-convergence-emea-t-rkiye-ubqf",
-      "date": "2026-12-04 10:00:00",
-      "event": "Spike Series 2026: Convergence EMEA - Türkiye",
-      "stage": "Playoffs: Upper Quarterfinals",
-      "team1": "PCIFIC Esports",
-      "team2": "Snake Team",
-      "team1_id": "3478",
-      "team2_id": "26070",
-      "match_result": "2-0",
-      "winner": "PCIFIC Esports",
-      "map_result": [
-        {
-          "map": "Lotus",
-          "score": "13-2",
-          "rounds": [
-            "0-0",
-            "1-0",
-            "2-0",
-            "2-1",
-            "3-1",
-            "4-1",
-            "5-1",
-            "6-1",
-            "7-1",
-            "8-1",
-            "9-1",
-            "10-1",
-            "10-2",
-            "11-2",
-            "12-2",
-            "13-2"
-          ]
-        },
-        {
-          "map": "Haven",
-          "score": "13-8",
-          "rounds": [
-            "0-0",
-            "0-1",
-            "0-2",
-            "1-2",
-            "1-3",
-            "2-3",
-            "3-3",
-            "4-3",
-            "5-3",
-            "5-4",
-            "6-4",
-            "7-4",
-            "8-4",
-            "8-5",
-            "8-6",
-            "9-6",
-            "10-6",
-            "11-6",
             "11-7",
             "11-8",
             "12-8",

@@ -1,9 +1,9 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-09T13:12:59.934Z",
+  "crawled_at": "2026-12-10T15:53:35.412Z",
   "from": "2026-01-01",
-  "to": "2026-12-09",
-  "last_match": "2026-12-08",
+  "to": "2026-12-10",
+  "last_match": "2026-12-10",
   "gap": 4,
   "top": 8,
   "min_maps": 10,
@@ -136,7 +136,7 @@
         "Nongshim RedForce"
       ],
       "previous": {
-        "crawled_at": "2026-12-08T12:22:17.657Z",
+        "crawled_at": "2026-12-09T13:12:59.934Z",
         "added": [],
         "removed": []
       }
@@ -182,10 +182,10 @@
         },
         {
           "team": "LEVIATÁN",
-          "maps": 92,
-          "bigW": 40,
+          "maps": 95,
+          "bigW": 42,
           "bigL": 21,
-          "share": 0.6630434782608695,
+          "share": 0.6631578947368421,
           "enough": true,
           "group": "Một chiều"
         },
@@ -264,7 +264,7 @@
         "Evil Geniuses"
       ],
       "previous": {
-        "crawled_at": "2026-12-08T12:22:17.657Z",
+        "crawled_at": "2026-12-09T13:12:59.934Z",
         "added": [],
         "removed": []
       }
@@ -355,10 +355,10 @@
         },
         {
           "team": "Trace Esports",
-          "maps": 77,
+          "maps": 80,
           "bigW": 20,
-          "bigL": 29,
-          "share": 0.6363636363636364,
+          "bigL": 31,
+          "share": 0.6375,
           "enough": true,
           "group": "Giằng co"
         },
@@ -392,7 +392,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-08T12:22:17.657Z",
+        "crawled_at": "2026-12-09T13:12:59.934Z",
         "added": [],
         "removed": []
       }
