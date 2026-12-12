@@ -1,9 +1,9 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-11T16:48:10.571Z",
+  "crawled_at": "2026-12-12T16:00:08.300Z",
   "from": "2026-01-01",
-  "to": "2026-12-11",
-  "last_match": "2026-12-11",
+  "to": "2026-12-12",
+  "last_match": "2026-12-12",
   "gap": 4,
   "top": 8,
   "min_maps": 10,
@@ -45,10 +45,10 @@
         },
         {
           "team": "T1",
-          "maps": 96,
+          "maps": 98,
           "bigW": 36,
-          "bigL": 27,
-          "share": 0.65625,
+          "bigL": 29,
+          "share": 0.6632653061224489,
           "enough": true,
           "group": "Một chiều"
         },
@@ -71,15 +71,6 @@
           "group": "Một chiều"
         },
         {
-          "team": "ZETA DIVISION",
-          "maps": 46,
-          "bigW": 7,
-          "bigL": 20,
-          "share": 0.5869565217391305,
-          "enough": true,
-          "group": "Một chiều"
-        },
-        {
           "team": "Nongshim RedForce",
           "maps": 121,
           "bigW": 45,
@@ -95,7 +86,7 @@
           "bigL": 28,
           "share": 0.5862068965517241,
           "enough": true,
-          "group": "Giằng co"
+          "group": "Một chiều"
         },
         {
           "team": "Rex Regum Qeon",
@@ -116,6 +107,15 @@
           "group": "Giằng co"
         },
         {
+          "team": "ZETA DIVISION",
+          "maps": 51,
+          "bigW": 8,
+          "bigL": 20,
+          "share": 0.5490196078431373,
+          "enough": true,
+          "group": "Giằng co"
+        },
+        {
           "team": "VARREL",
           "maps": 56,
           "bigW": 9,
@@ -132,13 +132,17 @@
         "T1",
         "DetonatioN FocusMe",
         "Global Esports",
-        "ZETA DIVISION",
-        "Nongshim RedForce"
+        "Nongshim RedForce",
+        "Paper Rex"
       ],
       "previous": {
-        "crawled_at": "2026-12-10T15:53:35.412Z",
-        "added": [],
-        "removed": []
+        "crawled_at": "2026-12-11T16:48:10.571Z",
+        "added": [
+          "Paper Rex"
+        ],
+        "removed": [
+          "ZETA DIVISION"
+        ]
       }
     },
     {
@@ -164,10 +168,19 @@
         },
         {
           "team": "ENVY",
-          "maps": 57,
+          "maps": 59,
           "bigW": 17,
           "bigL": 24,
-          "share": 0.7192982456140351,
+          "share": 0.6949152542372882,
+          "enough": true,
+          "group": "Một chiều"
+        },
+        {
+          "team": "LEVIATÁN",
+          "maps": 100,
+          "bigW": 45,
+          "bigL": 22,
+          "share": 0.67,
           "enough": true,
           "group": "Một chiều"
         },
@@ -177,15 +190,6 @@
           "bigW": 10,
           "bigL": 22,
           "share": 0.6666666666666666,
-          "enough": true,
-          "group": "Một chiều"
-        },
-        {
-          "team": "LEVIATÁN",
-          "maps": 95,
-          "bigW": 42,
-          "bigL": 21,
-          "share": 0.6631578947368421,
           "enough": true,
           "group": "Một chiều"
         },
@@ -200,10 +204,10 @@
         },
         {
           "team": "G2 Esports",
-          "maps": 116,
+          "maps": 120,
           "bigW": 49,
-          "bigL": 27,
-          "share": 0.6551724137931034,
+          "bigL": 29,
+          "share": 0.65,
           "enough": true,
           "group": "Một chiều"
         },
@@ -227,28 +231,28 @@
         },
         {
           "team": "LOUD",
-          "maps": 86,
+          "maps": 88,
           "bigW": 25,
           "bigL": 28,
-          "share": 0.6162790697674418,
+          "share": 0.6022727272727273,
           "enough": true,
           "group": "Giằng co"
         },
         {
           "team": "100 Thieves",
-          "maps": 102,
+          "maps": 107,
           "bigW": 44,
-          "bigL": 17,
-          "share": 0.5980392156862745,
+          "bigL": 19,
+          "share": 0.5887850467289719,
           "enough": true,
           "group": "Giằng co"
         },
         {
           "team": "Sentinels",
-          "maps": 61,
-          "bigW": 16,
+          "maps": 63,
+          "bigW": 17,
           "bigL": 19,
-          "share": 0.5737704918032787,
+          "share": 0.5714285714285714,
           "enough": true,
           "group": "Giằng co"
         }
@@ -257,14 +261,14 @@
         "KRÜ Esports",
         "FURIA",
         "ENVY",
-        "Cloud9",
         "LEVIATÁN",
+        "Cloud9",
         "MIBR",
         "G2 Esports",
         "Evil Geniuses"
       ],
       "previous": {
-        "crawled_at": "2026-12-10T15:53:35.412Z",
+        "crawled_at": "2026-12-11T16:48:10.571Z",
         "added": [],
         "removed": []
       }
@@ -346,10 +350,10 @@
         },
         {
           "team": "All Gamers",
-          "maps": 121,
-          "bigW": 43,
-          "bigL": 39,
-          "share": 0.6776859504132231,
+          "maps": 126,
+          "bigW": 44,
+          "bigL": 42,
+          "share": 0.6825396825396826,
           "enough": true,
           "group": "Giằng co"
         },
@@ -392,7 +396,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-10T15:53:35.412Z",
+        "crawled_at": "2026-12-11T16:48:10.571Z",
         "added": [],
         "removed": []
       }
