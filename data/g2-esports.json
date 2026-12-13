@@ -1,8 +1,140 @@
 {
   "team_id": "11058",
-  "crawled_at": "2026-12-12T15:45:36.108Z",
-  "since": "2025-12-29T15:43:08.487Z",
+  "crawled_at": "2026-12-13T14:38:31.321Z",
+  "since": "2025-12-29T14:34:53.734Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/799378/sentinels-vs-g2-esports-red-bull-home-ground-2026-sf",
+      "date": "2026-12-12 22:20:00",
+      "event": "Red Bull Home Ground 2026",
+      "stage": "Main Event: Semifinals",
+      "team1": "Sentinels",
+      "team2": "G2 Esports",
+      "team1_id": "2",
+      "team2_id": "11058",
+      "match_result": "1-2",
+      "winner": "G2 Esports",
+      "map_result": [
+        {
+          "map": "Bind",
+          "score": "13-10",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "3-0",
+            "3-1",
+            "3-2",
+            "4-2",
+            "4-3",
+            "4-4",
+            "4-5",
+            "4-6",
+            "5-6",
+            "5-7",
+            "6-7",
+            "7-7",
+            "7-8",
+            "7-9",
+            "8-9",
+            "9-9",
+            "10-9",
+            "10-10",
+            "11-10",
+            "12-10",
+            "13-10"
+          ]
+        },
+        {
+          "map": "Summit",
+          "score": "7-13",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "1-2",
+            "2-2",
+            "2-3",
+            "3-3",
+            "3-4",
+            "3-5",
+            "3-6",
+            "3-7",
+            "3-8",
+            "4-8",
+            "5-8",
+            "6-8",
+            "6-9",
+            "6-10",
+            "6-11",
+            "6-12",
+            "7-12",
+            "7-13"
+          ]
+        },
+        {
+          "map": "Lotus",
+          "score": "3-13",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "0-3",
+            "0-4",
+            "0-5",
+            "0-6",
+            "1-6",
+            "1-7",
+            "1-8",
+            "1-9",
+            "1-10",
+            "1-11",
+            "2-11",
+            "3-11",
+            "3-12",
+            "3-13"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.vlr.gg/799376/g2-esports-vs-zeta-division-red-bull-home-ground-2026-qf",
+      "date": "2026-12-12 18:25:00",
+      "event": "Red Bull Home Ground 2026",
+      "stage": "Main Event: Quarterfinals",
+      "team1": "G2 Esports",
+      "team2": "ZETA DIVISION",
+      "team1_id": "11058",
+      "team2_id": "5448",
+      "match_result": "1-0",
+      "winner": "G2 Esports",
+      "map_result": [
+        {
+          "map": "Haven",
+          "score": "13-4",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "1-2",
+            "2-2",
+            "3-2",
+            "4-2",
+            "5-2",
+            "6-2",
+            "6-3",
+            "7-3",
+            "8-3",
+            "9-3",
+            "9-4",
+            "10-4",
+            "11-4",
+            "12-4",
+            "13-4"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/799367/envy-vs-g2-esports-red-bull-home-ground-2026-d2",
       "date": "2026-12-11 17:50:00",

@@ -1,8 +1,46 @@
 {
   "team_id": "5448",
-  "crawled_at": "2026-12-12T15:58:33.505Z",
-  "since": "2025-12-29T15:57:30.211Z",
+  "crawled_at": "2026-12-13T14:56:29.696Z",
+  "since": "2025-12-29T14:55:07.193Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/799376/g2-esports-vs-zeta-division-red-bull-home-ground-2026-qf",
+      "date": "2026-12-12 18:25:00",
+      "event": "Red Bull Home Ground 2026",
+      "stage": "Main Event: Quarterfinals",
+      "team1": "G2 Esports",
+      "team2": "ZETA DIVISION",
+      "team1_id": "11058",
+      "team2_id": "5448",
+      "match_result": "1-0",
+      "winner": "G2 Esports",
+      "map_result": [
+        {
+          "map": "Haven",
+          "score": "13-4",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "1-2",
+            "2-2",
+            "3-2",
+            "4-2",
+            "5-2",
+            "6-2",
+            "6-3",
+            "7-3",
+            "8-3",
+            "9-3",
+            "9-4",
+            "10-4",
+            "11-4",
+            "12-4",
+            "13-4"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/799373/zeta-division-vs-100-thieves-red-bull-home-ground-2026-d2",
       "date": "2026-12-11 20:10:00",

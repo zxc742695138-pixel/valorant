@@ -1,8 +1,51 @@
 {
   "team_id": "427",
-  "crawled_at": "2026-12-12T15:45:45.574Z",
-  "since": "2025-12-29T15:44:17.012Z",
+  "crawled_at": "2026-12-13T14:38:52.727Z",
+  "since": "2025-12-29T14:36:36.980Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/799375/loud-vs-envy-red-bull-home-ground-2026-qf",
+      "date": "2026-12-12 17:00:00",
+      "event": "Red Bull Home Ground 2026",
+      "stage": "Main Event: Quarterfinals",
+      "team1": "LOUD",
+      "team2": "ENVY",
+      "team1_id": "6961",
+      "team2_id": "427",
+      "match_result": "1-0",
+      "winner": "LOUD",
+      "map_result": [
+        {
+          "map": "Summit",
+          "score": "13-9",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "3-0",
+            "4-0",
+            "5-0",
+            "6-0",
+            "6-1",
+            "6-2",
+            "6-3",
+            "6-4",
+            "6-5",
+            "7-5",
+            "7-6",
+            "7-7",
+            "8-7",
+            "9-7",
+            "9-8",
+            "9-9",
+            "10-9",
+            "11-9",
+            "12-9",
+            "13-9"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/799367/envy-vs-g2-esports-red-bull-home-ground-2026-d2",
       "date": "2026-12-11 17:50:00",

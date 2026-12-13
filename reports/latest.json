@@ -1,8 +1,8 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-12T16:00:08.300Z",
+  "crawled_at": "2026-12-13T14:58:35.912Z",
   "from": "2026-01-01",
-  "to": "2026-12-12",
+  "to": "2026-12-13",
   "last_match": "2026-12-12",
   "gap": 4,
   "top": 8,
@@ -108,10 +108,10 @@
         },
         {
           "team": "ZETA DIVISION",
-          "maps": 51,
+          "maps": 52,
           "bigW": 8,
-          "bigL": 20,
-          "share": 0.5490196078431373,
+          "bigL": 21,
+          "share": 0.5576923076923077,
           "enough": true,
           "group": "Giằng co"
         },
@@ -136,13 +136,9 @@
         "Paper Rex"
       ],
       "previous": {
-        "crawled_at": "2026-12-11T16:48:10.571Z",
-        "added": [
-          "Paper Rex"
-        ],
-        "removed": [
-          "ZETA DIVISION"
-        ]
+        "crawled_at": "2026-12-12T16:00:08.300Z",
+        "added": [],
+        "removed": []
       }
     },
     {
@@ -168,10 +164,10 @@
         },
         {
           "team": "ENVY",
-          "maps": 59,
+          "maps": 60,
           "bigW": 17,
-          "bigL": 24,
-          "share": 0.6949152542372882,
+          "bigL": 25,
+          "share": 0.7,
           "enough": true,
           "group": "Một chiều"
         },
@@ -204,10 +200,10 @@
         },
         {
           "team": "G2 Esports",
-          "maps": 120,
-          "bigW": 49,
+          "maps": 124,
+          "bigW": 52,
           "bigL": 29,
-          "share": 0.65,
+          "share": 0.6532258064516129,
           "enough": true,
           "group": "Một chiều"
         },
@@ -231,10 +227,10 @@
         },
         {
           "team": "LOUD",
-          "maps": 88,
-          "bigW": 25,
-          "bigL": 28,
-          "share": 0.6022727272727273,
+          "maps": 91,
+          "bigW": 26,
+          "bigL": 29,
+          "share": 0.6043956043956044,
           "enough": true,
           "group": "Giằng co"
         },
@@ -249,10 +245,10 @@
         },
         {
           "team": "Sentinels",
-          "maps": 63,
+          "maps": 66,
           "bigW": 17,
-          "bigL": 19,
-          "share": 0.5714285714285714,
+          "bigL": 21,
+          "share": 0.5757575757575758,
           "enough": true,
           "group": "Giằng co"
         }
@@ -268,7 +264,7 @@
         "Evil Geniuses"
       ],
       "previous": {
-        "crawled_at": "2026-12-11T16:48:10.571Z",
+        "crawled_at": "2026-12-12T16:00:08.300Z",
         "added": [],
         "removed": []
       }
@@ -396,7 +392,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-11T16:48:10.571Z",
+        "crawled_at": "2026-12-12T16:00:08.300Z",
         "added": [],
         "removed": []
       }
