@@ -1,9 +1,9 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-13T14:58:35.912Z",
+  "crawled_at": "2026-12-14T16:18:42.983Z",
   "from": "2026-01-01",
-  "to": "2026-12-13",
-  "last_match": "2026-12-12",
+  "to": "2026-12-14",
+  "last_match": "2026-12-13",
   "gap": 4,
   "top": 8,
   "min_maps": 10,
@@ -136,7 +136,7 @@
         "Paper Rex"
       ],
       "previous": {
-        "crawled_at": "2026-12-12T16:00:08.300Z",
+        "crawled_at": "2026-12-13T14:58:35.912Z",
         "added": [],
         "removed": []
       }
@@ -199,20 +199,20 @@
           "group": "Một chiều"
         },
         {
-          "team": "G2 Esports",
-          "maps": 124,
-          "bigW": 52,
-          "bigL": 29,
-          "share": 0.6532258064516129,
-          "enough": true,
-          "group": "Một chiều"
-        },
-        {
           "team": "Evil Geniuses",
           "maps": 54,
           "bigW": 13,
           "bigL": 22,
           "share": 0.6481481481481481,
+          "enough": true,
+          "group": "Một chiều"
+        },
+        {
+          "team": "G2 Esports",
+          "maps": 127,
+          "bigW": 52,
+          "bigL": 30,
+          "share": 0.6456692913385826,
           "enough": true,
           "group": "Một chiều"
         },
@@ -260,11 +260,11 @@
         "LEVIATÁN",
         "Cloud9",
         "MIBR",
-        "G2 Esports",
-        "Evil Geniuses"
+        "Evil Geniuses",
+        "G2 Esports"
       ],
       "previous": {
-        "crawled_at": "2026-12-12T16:00:08.300Z",
+        "crawled_at": "2026-12-13T14:58:35.912Z",
         "added": [],
         "removed": []
       }
@@ -392,7 +392,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-12T16:00:08.300Z",
+        "crawled_at": "2026-12-13T14:58:35.912Z",
         "added": [],
         "removed": []
       }
