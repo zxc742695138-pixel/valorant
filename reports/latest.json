@@ -1,9 +1,9 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-17T07:37:33.276Z",
+  "crawled_at": "2026-12-18T06:59:56.793Z",
   "from": "2026-01-01",
-  "to": "2026-12-17",
-  "last_match": "2026-12-15",
+  "to": "2026-12-18",
+  "last_match": "2026-12-17",
   "gap": 4,
   "top": 8,
   "min_maps": 10,
@@ -136,7 +136,7 @@
         "Paper Rex"
       ],
       "previous": {
-        "crawled_at": "2026-12-16T12:45:09.818Z",
+        "crawled_at": "2026-12-17T07:37:33.276Z",
         "added": [],
         "removed": []
       }
@@ -264,7 +264,7 @@
         "G2 Esports"
       ],
       "previous": {
-        "crawled_at": "2026-12-16T12:45:09.818Z",
+        "crawled_at": "2026-12-17T07:37:33.276Z",
         "added": [],
         "removed": []
       }
@@ -392,7 +392,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-16T12:45:09.818Z",
+        "crawled_at": "2026-12-17T07:37:33.276Z",
         "added": [],
         "removed": []
       }
