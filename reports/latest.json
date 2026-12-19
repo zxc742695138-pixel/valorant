@@ -1,9 +1,9 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-18T06:59:56.793Z",
+  "crawled_at": "2026-12-19T06:48:34.157Z",
   "from": "2026-01-01",
-  "to": "2026-12-18",
-  "last_match": "2026-12-17",
+  "to": "2026-12-19",
+  "last_match": "2026-12-18",
   "gap": 4,
   "top": 8,
   "min_maps": 10,
@@ -136,7 +136,7 @@
         "Paper Rex"
       ],
       "previous": {
-        "crawled_at": "2026-12-17T07:37:33.276Z",
+        "crawled_at": "2026-12-18T06:59:56.793Z",
         "added": [],
         "removed": []
       }
@@ -227,10 +227,10 @@
         },
         {
           "team": "LOUD",
-          "maps": 91,
+          "maps": 94,
           "bigW": 26,
-          "bigL": 29,
-          "share": 0.6043956043956044,
+          "bigL": 30,
+          "share": 0.5957446808510638,
           "enough": true,
           "group": "Giằng co"
         },
@@ -245,10 +245,10 @@
         },
         {
           "team": "Sentinels",
-          "maps": 66,
-          "bigW": 17,
+          "maps": 69,
+          "bigW": 18,
           "bigL": 21,
-          "share": 0.5757575757575758,
+          "share": 0.5652173913043478,
           "enough": true,
           "group": "Giằng co"
         }
@@ -264,7 +264,7 @@
         "G2 Esports"
       ],
       "previous": {
-        "crawled_at": "2026-12-17T07:37:33.276Z",
+        "crawled_at": "2026-12-18T06:59:56.793Z",
         "added": [],
         "removed": []
       }
@@ -392,7 +392,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-17T07:37:33.276Z",
+        "crawled_at": "2026-12-18T06:59:56.793Z",
         "added": [],
         "removed": []
       }

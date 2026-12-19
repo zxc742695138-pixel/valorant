@@ -1,8 +1,76 @@
 {
   "team_id": "12694",
-  "crawled_at": "2026-12-18T06:52:54.347Z",
-  "since": "2025-12-29T06:52:04.486Z",
+  "crawled_at": "2026-12-19T06:39:01.998Z",
+  "since": "2025-12-29T06:37:42.136Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/800253/bbl-esports-vs-gentle-mates-project-blender-2026-qf",
+      "date": "2026-12-18 12:20:00",
+      "event": "Project Blender 2026",
+      "stage": "Phase 3: Quarterfinals",
+      "team1": "BBL Esports",
+      "team2": "Gentle Mates",
+      "team1_id": "397",
+      "team2_id": "12694",
+      "match_result": "0-2",
+      "winner": "Gentle Mates",
+      "map_result": [
+        {
+          "map": "Abyss",
+          "score": "7-13",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "0-2",
+            "0-3",
+            "0-4",
+            "0-5",
+            "0-6",
+            "1-6",
+            "2-6",
+            "3-6",
+            "3-7",
+            "3-8",
+            "4-8",
+            "4-9",
+            "4-10",
+            "5-10",
+            "6-10",
+            "7-10",
+            "7-11",
+            "7-12",
+            "7-13"
+          ]
+        },
+        {
+          "map": "Lotus",
+          "score": "7-13",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "3-0",
+            "3-1",
+            "4-1",
+            "4-2",
+            "4-3",
+            "4-4",
+            "4-5",
+            "4-6",
+            "5-6",
+            "6-6",
+            "6-7",
+            "6-8",
+            "7-8",
+            "7-9",
+            "7-10",
+            "7-11",
+            "7-12",
+            "7-13"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/729674/gentle-mates-vs-eintracht-frankfurt-vct-2026-emea-stage-2-lr1",
       "date": "2026-08-12 11:00:00",
