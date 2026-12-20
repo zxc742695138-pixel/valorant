@@ -1,8 +1,75 @@
 {
   "team_id": "1184",
-  "crawled_at": "2026-12-19T06:37:51.026Z",
-  "since": "2025-12-29T06:35:55.293Z",
+  "crawled_at": "2026-12-20T06:47:44.513Z",
+  "since": "2025-12-29T06:45:16.078Z",
   "matches": [
+    {
+      "url": "https://www.vlr.gg/800257/eintracht-frankfurt-vs-fut-esports-project-blender-2026-sf",
+      "date": "2026-12-19 08:00:00",
+      "event": "Project Blender 2026",
+      "stage": "Phase 3: Semifinals",
+      "team1": "Eintracht Frankfurt",
+      "team2": "FUT Esports",
+      "team1_id": "14478",
+      "team2_id": "1184",
+      "match_result": "2-0",
+      "winner": "Eintracht Frankfurt",
+      "map_result": [
+        {
+          "map": "Summit",
+          "score": "13-9",
+          "rounds": [
+            "0-0",
+            "1-0",
+            "2-0",
+            "2-1",
+            "3-1",
+            "3-2",
+            "4-2",
+            "5-2",
+            "5-3",
+            "5-4",
+            "6-4",
+            "7-4",
+            "8-4",
+            "9-4",
+            "10-4",
+            "11-4",
+            "12-4",
+            "12-5",
+            "12-6",
+            "12-7",
+            "12-8",
+            "12-9",
+            "13-9"
+          ]
+        },
+        {
+          "map": "Corrode",
+          "score": "13-4",
+          "rounds": [
+            "0-0",
+            "0-1",
+            "1-1",
+            "2-1",
+            "3-1",
+            "3-2",
+            "3-3",
+            "4-3",
+            "5-3",
+            "6-3",
+            "6-4",
+            "7-4",
+            "8-4",
+            "9-4",
+            "10-4",
+            "11-4",
+            "12-4",
+            "13-4"
+          ]
+        }
+      ]
+    },
     {
       "url": "https://www.vlr.gg/800255/fut-esports-vs-aurora-gaming-project-blender-2026-qf",
       "date": "2026-12-18 05:00:00",
