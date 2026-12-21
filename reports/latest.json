@@ -1,9 +1,9 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-20T07:01:25.243Z",
+  "crawled_at": "2026-12-21T07:36:55.454Z",
   "from": "2026-01-01",
-  "to": "2026-12-20",
-  "last_match": "2026-12-19",
+  "to": "2026-12-21",
+  "last_match": "2026-12-20",
   "gap": 4,
   "top": 8,
   "min_maps": 10,
@@ -89,29 +89,29 @@
           "group": "Một chiều"
         },
         {
-          "team": "Rex Regum Qeon",
-          "maps": 67,
-          "bigW": 15,
-          "bigL": 23,
-          "share": 0.5671641791044776,
-          "enough": true,
-          "group": "Giằng co"
-        },
-        {
-          "team": "Gen.G",
-          "maps": 71,
-          "bigW": 19,
-          "bigL": 21,
-          "share": 0.5633802816901409,
-          "enough": true,
-          "group": "Giằng co"
-        },
-        {
           "team": "ZETA DIVISION",
           "maps": 52,
           "bigW": 8,
           "bigL": 21,
           "share": 0.5576923076923077,
+          "enough": true,
+          "group": "Giằng co"
+        },
+        {
+          "team": "Rex Regum Qeon",
+          "maps": 70,
+          "bigW": 15,
+          "bigL": 24,
+          "share": 0.5571428571428572,
+          "enough": true,
+          "group": "Giằng co"
+        },
+        {
+          "team": "Gen.G",
+          "maps": 74,
+          "bigW": 20,
+          "bigL": 21,
+          "share": 0.5540540540540541,
           "enough": true,
           "group": "Giằng co"
         },
@@ -136,7 +136,7 @@
         "Nongshim RedForce"
       ],
       "previous": {
-        "crawled_at": "2026-12-19T06:48:34.157Z",
+        "crawled_at": "2026-12-20T07:01:25.243Z",
         "added": [],
         "removed": []
       }
@@ -226,6 +226,15 @@
           "group": "Giằng co"
         },
         {
+          "team": "100 Thieves",
+          "maps": 115,
+          "bigW": 50,
+          "bigL": 19,
+          "share": 0.6,
+          "enough": true,
+          "group": "Giằng co"
+        },
+        {
           "team": "LOUD",
           "maps": 99,
           "bigW": 26,
@@ -235,20 +244,11 @@
           "group": "Giằng co"
         },
         {
-          "team": "100 Thieves",
-          "maps": 111,
-          "bigW": 47,
-          "bigL": 19,
-          "share": 0.5945945945945946,
-          "enough": true,
-          "group": "Giằng co"
-        },
-        {
           "team": "Sentinels",
-          "maps": 72,
+          "maps": 77,
           "bigW": 19,
-          "bigL": 21,
-          "share": 0.5555555555555556,
+          "bigL": 24,
+          "share": 0.5584415584415584,
           "enough": true,
           "group": "Giằng co"
         }
@@ -264,7 +264,7 @@
         "G2 Esports"
       ],
       "previous": {
-        "crawled_at": "2026-12-19T06:48:34.157Z",
+        "crawled_at": "2026-12-20T07:01:25.243Z",
         "added": [],
         "removed": []
       }
@@ -392,7 +392,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-19T06:48:34.157Z",
+        "crawled_at": "2026-12-20T07:01:25.243Z",
         "added": [],
         "removed": []
       }
