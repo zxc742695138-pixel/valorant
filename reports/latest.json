@@ -1,9 +1,9 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2026-12-21T07:36:55.454Z",
+  "crawled_at": "2026-12-22T07:54:31.221Z",
   "from": "2026-01-01",
-  "to": "2026-12-21",
-  "last_match": "2026-12-20",
+  "to": "2026-12-22",
+  "last_match": "2026-12-21",
   "gap": 4,
   "top": 8,
   "min_maps": 10,
@@ -136,7 +136,7 @@
         "Nongshim RedForce"
       ],
       "previous": {
-        "crawled_at": "2026-12-20T07:01:25.243Z",
+        "crawled_at": "2026-12-21T07:36:55.454Z",
         "added": [],
         "removed": []
       }
@@ -264,7 +264,7 @@
         "G2 Esports"
       ],
       "previous": {
-        "crawled_at": "2026-12-20T07:01:25.243Z",
+        "crawled_at": "2026-12-21T07:36:55.454Z",
         "added": [],
         "removed": []
       }
@@ -392,7 +392,7 @@
         "TYLOO"
       ],
       "previous": {
-        "crawled_at": "2026-12-20T07:01:25.243Z",
+        "crawled_at": "2026-12-21T07:36:55.454Z",
         "added": [],
         "removed": []
       }
