@@ -1,38 +1,11 @@
 {
   "Pacific": {
-    "whitelist": [
-      "FULL SENSE",
-      "Team Secret",
-      "KIWOOM DRX",
-      "T1",
-      "DetonatioN FocusMe",
-      "Global Esports",
-      "Paper Rex",
-      "Nongshim RedForce"
-    ]
+    "whitelist": []
   },
   "Americas": {
-    "whitelist": [
-      "KRÜ Esports",
-      "FURIA",
-      "ENVY",
-      "LEVIATÁN",
-      "Cloud9",
-      "MIBR",
-      "Evil Geniuses",
-      "G2 Esports"
-    ]
+    "whitelist": []
   },
   "China": {
-    "whitelist": [
-      "EDward Gaming",
-      "Bilibili Gaming",
-      "JD Gaming",
-      "Dragon Ranger Gaming",
-      "FunPlus Phoenix",
-      "Xi Lai Gaming",
-      "Nova Esports",
-      "TYLOO"
-    ]
+    "whitelist": []
   }
 }
