@@ -1,7 +1,7 @@
 {
   "team_id": "1120",
-  "crawled_at": "2027-01-01T08:39:46.587Z",
-  "since": "2026-07-05T08:39:11.549Z",
+  "crawled_at": "2027-01-02T07:57:46.633Z",
+  "since": "2026-07-06T07:57:17.456Z",
   "matches": [
     {
       "url": "https://www.vlr.gg/797265/bilibili-gaming-vs-edward-gaming-shanghai-esports-masters-2026-playoffs-sf",
@@ -1049,69 +1049,6 @@
             "3-11",
             "3-12",
             "3-13"
-          ]
-        }
-      ]
-    },
-    {
-      "url": "https://www.vlr.gg/706758/bbl-esports-vs-edward-gaming-esports-world-cup-2026-decider-a",
-      "date": "2026-07-06 07:00:00",
-      "event": "Esports World Cup 2026",
-      "stage": "Group Stage: Decider (A)",
-      "team1": "BBL Esports",
-      "team2": "EDward Gaming",
-      "team1_id": "397",
-      "team2_id": "1120",
-      "match_result": "2-0",
-      "winner": "BBL Esports",
-      "map_result": [
-        {
-          "map": "Lotus",
-          "score": "13-4",
-          "rounds": [
-            "0-0",
-            "1-0",
-            "2-0",
-            "3-0",
-            "4-0",
-            "5-0",
-            "6-0",
-            "7-0",
-            "8-0",
-            "9-0",
-            "10-0",
-            "11-0",
-            "12-0",
-            "12-1",
-            "12-2",
-            "12-3",
-            "12-4",
-            "13-4"
-          ]
-        },
-        {
-          "map": "Breeze",
-          "score": "13-5",
-          "rounds": [
-            "0-0",
-            "1-0",
-            "2-0",
-            "3-0",
-            "4-0",
-            "5-0",
-            "6-0",
-            "7-0",
-            "7-1",
-            "8-1",
-            "8-2",
-            "8-3",
-            "8-4",
-            "9-4",
-            "10-4",
-            "11-4",
-            "12-4",
-            "12-5",
-            "13-5"
           ]
         }
       ]

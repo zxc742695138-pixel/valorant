@@ -1,8 +1,8 @@
 {
   "kind": "one_sided",
-  "crawled_at": "2027-01-01T08:42:59.557Z",
+  "crawled_at": "2027-01-02T08:00:36.207Z",
   "from": "2027-01-01",
-  "to": "2027-01-01",
+  "to": "2027-01-02",
   "last_match": "",
   "gap": 4,
   "top": 8,
@@ -127,18 +127,9 @@
       ],
       "whitelist": [],
       "previous": {
-        "crawled_at": "2026-12-31T08:17:34.824Z",
+        "crawled_at": "2027-01-01T08:42:59.557Z",
         "added": [],
-        "removed": [
-          "FULL SENSE",
-          "Team Secret",
-          "KIWOOM DRX",
-          "T1",
-          "DetonatioN FocusMe",
-          "Global Esports",
-          "Paper Rex",
-          "Nongshim RedForce"
-        ]
+        "removed": []
       }
     },
     {
@@ -255,18 +246,9 @@
       ],
       "whitelist": [],
       "previous": {
-        "crawled_at": "2026-12-31T08:17:34.824Z",
+        "crawled_at": "2027-01-01T08:42:59.557Z",
         "added": [],
-        "removed": [
-          "KRÜ Esports",
-          "FURIA",
-          "ENVY",
-          "LEVIATÁN",
-          "Cloud9",
-          "MIBR",
-          "Evil Geniuses",
-          "G2 Esports"
-        ]
+        "removed": []
       }
     },
     {
@@ -383,18 +365,9 @@
       ],
       "whitelist": [],
       "previous": {
-        "crawled_at": "2026-12-31T08:17:34.824Z",
+        "crawled_at": "2027-01-01T08:42:59.557Z",
         "added": [],
-        "removed": [
-          "EDward Gaming",
-          "Bilibili Gaming",
-          "JD Gaming",
-          "Dragon Ranger Gaming",
-          "FunPlus Phoenix",
-          "Xi Lai Gaming",
-          "Nova Esports",
-          "TYLOO"
-        ]
+        "removed": []
       }
     }
   ]

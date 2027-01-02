@@ -8,15 +8,15 @@
 
 ## Danh sách
 
-- Dữ liệu: vlr.gg, mùa 2027 (2027-01-01 → 2027-01-01), mọi giải, chỉ trận giữa hai đội nhượng quyền
+- Dữ liệu: vlr.gg, mùa 2027 (2027-01-01 → 2027-01-02), mọi giải, chỉ trận giữa hai đội nhượng quyền
 - Chỉ số: % map của đội kết thúc **cách ≥ 4 round** (thắng đậm hoặc thua đậm)
 - **Whitelist (Một chiều)** = 8/12 đội có tỉ lệ cao nhất mỗi khu vực; đội có dưới 10 map trong mùa chưa được xếp nhóm (không cược)
 
 | Khu vực | Whitelist — Một chiều (% map đậm) | Giằng co | Thay đổi whitelist so với lần trước |
 |---|---|---|---|
-| Pacific | — | — | ra: FULL SENSE, Team Secret, KIWOOM DRX, T1, DetonatioN FocusMe, Global Esports, Paper Rex, Nongshim RedForce |
-| Americas | — | — | ra: KRÜ Esports, FURIA, ENVY, LEVIATÁN, Cloud9, MIBR, Evil Geniuses, G2 Esports |
-| China | — | — | ra: EDward Gaming, Bilibili Gaming, JD Gaming, Dragon Ranger Gaming, FunPlus Phoenix, Xi Lai Gaming, Nova Esports, TYLOO |
+| Pacific | — | — | không đổi |
+| Americas | — | — | không đổi |
+| China | — | — | không đổi |
 
 - 6 map của China National Tournament Season 7: Finals (30/11–04/12) không có dữ liệu từng round trên vlr.gg nên không được tính.
 - 38 map của China National Tournament Season 7: Pro Qualifier (13/11–25/11) không có dữ liệu từng round trên vlr.gg nên không được tính.
